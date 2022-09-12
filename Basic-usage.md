@@ -1,3 +1,5 @@
+This is a slightly modified documentation based heavily on the uwsampa template.
+
 Features
 --------
 
