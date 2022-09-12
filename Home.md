@@ -1,3 +1,1 @@
-Welcome to the WYChow Lab website wiki!
-
-[Basic usage]
+Welcome to the WYChow Lab website wiki! Use the sidebar links to find what you need.
