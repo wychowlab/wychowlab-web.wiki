@@ -11,6 +11,18 @@ Features
 [Bootstrap]: http://getbootstrap.com/
 
 
+[Bundler]: https://bundler.io/
+[jekyll-seo-tag]: https://github.com/jekyll/jekyll-seo-tag
+[twittercards]: https://developer.twitter.com/en/docs/twitter-for-websites/cards/overview/abouts-cards
+[pylatexenc]: https://pylatexenc.readthedocs.io/en/latest/latex2text/
+[fontjoy]: https://fontjoy.com/
+[gwf]: https://fonts.google.com/
+[jQuery]: https://jquery.com/
+[lightbox]: https://lokeshdhakar.com/projects/lightbox2/
+[html-proofer]: https://github.com/gjtorikian/html-proofer
+
+
+
 Setup
 -----
 
