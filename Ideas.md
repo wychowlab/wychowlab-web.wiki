@@ -1,7 +1,5 @@
 Some ideas on features to add in no particular order.
 
-# Ideas
-
 * Make job adverts into a special kind of post 
   * tagged on to the top of the Join page
   * automatically marked as out of date when the deadline has passed
