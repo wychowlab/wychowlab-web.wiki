@@ -7,6 +7,7 @@ Some ideas on features to add in no particular order.
   * include TOC graphic if there is one
   * highlight authors
   * separate bib files
+  * host/provide PDFs
 * Publications page: think about whether [bibble](https://github.com/sampsyo/bibble) is still good enough. Current snags:
   * journals are called "venues" 
   * bibble uses [pybtex](https://pybtex.org/), which is supposed to be able to handle Unicode, but bibble doesn't output Unicode correctly.
