@@ -1,6 +1,4 @@
-# Some ideas on features to add
-
-In no particular order...
+Some ideas on features to add in no particular order.
 
 # Ideas
 
