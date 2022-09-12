@@ -10,7 +10,10 @@ Features
 
 [Bootstrap]: http://getbootstrap.com/
 
-
+[Jekyll]: http://jekyllrb.com/
+[sampa]: http://sampa.cs.washington.edu/
+[license]: https://creativecommons.org/licenses/by-nc/4.0/
+[uwsamparepo]: https://github.com/uwsampa/research-group-web
 [Bundler]: https://bundler.io/
 [jekyll-seo-tag]: https://github.com/jekyll/jekyll-seo-tag
 [twittercards]: https://developer.twitter.com/en/docs/twitter-for-websites/cards/overview/abouts-cards
